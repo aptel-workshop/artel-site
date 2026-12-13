@@ -118,6 +118,17 @@ footer a{color:#c9d6e4;text-decoration:none}
 .mobile-bar a{flex:1;text-align:center;padding:13px;border-radius:11px;text-decoration:none;
   font-weight:700;color:#fff;background:rgba(255,255,255,.08)}
 .mobile-bar a.main{background:linear-gradient(135deg,var(--accent),#ff8a52)}
+.rental{background:linear-gradient(160deg,#0c131b,#152232 60%,#0c131b);color:#f3f6fa}
+.rental h2{color:#fff}
+.rental .sub{color:#9fb0c2}
+.rental-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;
+  margin:0 0 22px}
+.rental-chip{display:flex;align-items:center;gap:10px;text-decoration:none;color:#e8f0f9;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;
+  padding:12px 14px;font-weight:600;font-size:15px}
+.rental-chip:hover{background:rgba(232,85,31,.18);border-color:rgba(255,138,82,.55)}
+.rental-chip span{font-size:19px}
+.rental-chip small{margin-left:auto;color:#9fb0c2;font-weight:400;white-space:nowrap}
 @media (max-width:900px){
   .hero-grid,.form-wrap{grid-template-columns:1fr}
   .hero{padding-bottom:40px}
@@ -138,7 +149,10 @@ footer a{color:#c9d6e4;text-decoration:none}
         <div class="logo">А</div>
         <div>Мастерская «Артель»<small>ремонт ВАЗ · запчасти · Санкт-Петербург</small></div>
       </div>
-      <a class="call" href="tel:+79219512967">+7 921 951-29-67</a>
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="call" href="rental.html">Аренда</a>
+        <a class="call" href="tel:+79219512967">+7 921 951-29-67</a>
+      </div>
     </div>
 
     <div class="hero-grid">
@@ -148,6 +162,7 @@ footer a{color:#c9d6e4;text-decoration:none}
           Сначала смотрим машину и называем сумму, потом делаем.</p>
         <div class="cta">
           <a class="btn btn-main" href="#zapis">Записаться на ремонт</a>
+          <a class="btn btn-ghost" href="rental.html">Аренда инструмента и техники</a>
           <a class="btn btn-ghost" href="https://vk.com/public24394539" target="_blank" rel="noopener">Написать в ВК</a>
         </div>
         <div class="hero-facts">
@@ -175,6 +190,7 @@ footer a{color:#c9d6e4;text-decoration:none}
       она зависит от машины и объёма. Стоимость деталей считаем отдельно.</p>
     <div class="grid">
       <article class="svc"><h3>Диагностика ходовой</h3><div class="price">от 800 <span>₽</span></div><button class="link-btn" type="button" data-service="Диагностика ходовой">Записаться →</button></article>
+<article class="svc"><h3>Замена КПП ВАЗ</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена КПП ВАЗ">Записаться →</button></article>
 <article class="svc"><h3>Замена ремня ГРМ (16 кл.)</h3><div class="price">от 4 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ремня ГРМ (16 кл.)">Записаться →</button></article>
 <article class="svc"><h3>Замена сцепления</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена сцепления">Записаться →</button></article>
 <article class="svc"><h3>Замена масла и фильтра</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена масла и фильтра">Записаться →</button></article>
@@ -185,9 +201,34 @@ footer a{color:#c9d6e4;text-decoration:none}
   </div>
 </section>
 
-<section><div class="wrap"><h2>Комплексы со скидкой</h2><p class="sub">Две работы вместе дешевле, чем по отдельности.</p><div class="grid"><article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена сцепления + Кузовной ремонт 1 элемента</h3><div class="price">от 9 400 ₽</div></article>
-<article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена сцепления + Замена ремня ГРМ (16 кл.)</h3><div class="price">от 9 400 ₽</div></article>
-<article class="bundle"><div class="save">выгода 900 ₽</div><h3>Кузовной ремонт 1 элемента + Замена ремня ГРМ (16 кл.)</h3><div class="price">от 8 100 ₽</div></article></div></div></section>
+<section><div class="wrap"><h2>Комплексы со скидкой</h2><p class="sub">Две работы вместе дешевле, чем по отдельности.</p><div class="grid"><article class="bundle"><div class="save">выгода 1 200 ₽</div><h3>Замена КПП ВАЗ + Замена сцепления</h3><div class="price">от 10 800 ₽</div></article>
+<article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена КПП ВАЗ + Кузовной ремонт 1 элемента</h3><div class="price">от 9 400 ₽</div></article>
+<article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена сцепления + Кузовной ремонт 1 элемента</h3><div class="price">от 9 400 ₽</div></article></div></div></section>
+
+<section class="rental" id="arenda">
+  <div class="wrap">
+    <h2>Аренда инструмента, техники и людей</h2>
+    <p class="sub">13 направлений: ручной и строительный инструмент, авто, спецтехника,
+      прицепы, буры, генераторы, вагончики, грузовой транспорт, манипуляторы,
+      бригады декораторов, бутафория и рабочие. Цены — «от», залог возвращается.</p>
+    <div class="rental-chips">
+      <a class="rental-chip" href="rental.html#hand"><span>🧰</span>Ручной инструмент<small>от 300 ₽</small></a>
+<a class="rental-chip" href="rental.html#auto"><span>🚗</span>Авто<small>от 2 200 ₽</small></a>
+<a class="rental-chip" href="rental.html#build"><span>🧱</span>Строительный инструмент<small>от 500 ₽</small></a>
+<a class="rental-chip" href="rental.html#special"><span>🚜</span>Спецтехника<small>от 6 000 ₽</small></a>
+<a class="rental-chip" href="rental.html#trailers"><span>🚛</span>Прицепы<small>от 700 ₽</small></a>
+<a class="rental-chip" href="rental.html#drills"><span>🕳</span>Буры<small>от 300 ₽</small></a>
+<a class="rental-chip" href="rental.html#generators"><span>⚡</span>Генераторы<small>от 900 ₽</small></a>
+<a class="rental-chip" href="rental.html#cabins"><span>🏚</span>Вагончики<small>от 800 ₽</small></a>
+<a class="rental-chip" href="rental.html#freight"><span>📦</span>Грузовой транспорт<small>от 55 ₽</small></a>
+<a class="rental-chip" href="rental.html#manipulators"><span>🏗</span>Манипуляторы<small>от 6 000 ₽</small></a>
+<a class="rental-chip" href="rental.html#decorators"><span>🎨</span>Бригады декораторов<small>от 5 000 ₽</small></a>
+<a class="rental-chip" href="rental.html#props"><span>🎭</span>Бутафория<small>от 500 ₽</small></a>
+<a class="rental-chip" href="rental.html#workers"><span>👷</span>Рабочие<small>от 500 ₽</small></a>
+    </div>
+    <a class="btn btn-main" href="rental.html">Смотреть прайс и оставить заявку</a>
+  </div>
+</section>
 
 <section class="why">
   <div class="wrap">
@@ -253,6 +294,7 @@ footer a{color:#c9d6e4;text-decoration:none}
           <select id="service" name="service">
             <option value="">Не знаю — нужна консультация</option>
             <option value="Диагностика ходовой">Диагностика ходовой — от 800 ₽</option>
+<option value="Замена КПП ВАЗ">Замена КПП ВАЗ — от 6 000 ₽</option>
 <option value="Замена ремня ГРМ (16 кл.)">Замена ремня ГРМ (16 кл.) — от 4 500 ₽</option>
 <option value="Замена сцепления">Замена сцепления — от 6 000 ₽</option>
 <option value="Замена масла и фильтра">Замена масла и фильтра — от 1 500 ₽</option>
@@ -278,7 +320,8 @@ footer a{color:#c9d6e4;text-decoration:none}
 <footer>
   <div class="wrap">
     <div>Мастерская «Артель» · Уманский 79 · 2026</div>
-    <div><a href="https://vk.com/public24394539" target="_blank" rel="noopener">ВКонтакте</a> ·
+    <div><a href="rental.html">Аренда</a> ·
+      <a href="https://vk.com/public24394539" target="_blank" rel="noopener">ВКонтакте</a> ·
       <a href="tel:+79219512967">+7 921 951-29-67</a></div>
   </div>
 </footer>
@@ -286,6 +329,7 @@ footer a{color:#c9d6e4;text-decoration:none}
 <div class="mobile-bar">
   <a class="main" href="tel:+79219512967">Позвонить</a>
   <a href="#zapis">Записаться</a>
+  <a href="rental.html">Аренда</a>
 </div>
 
 <script>
