@@ -9,7 +9,7 @@
 <meta property="og:title" content="Автосервис «Артель» — Санкт-Петербург">
 <meta property="og:description" content="Ремонт ВАЗ и Lada, запчасти, кузовные работы. Запись: +7 921 951-29-67">
 <meta name="theme-color" content="#0c131b">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Мастерская «Артель»", "telephone": "+79219512967", "address": {"@type": "PostalAddress", "streetAddress": "Уманский 79", "addressLocality": "Санкт-Петербург", "addressCountry": "RU"}, "url": "https://vk.com/public24394539", "priceRange": "от 800 ₽"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Мастерская «Артель»", "telephone": "+79219512967", "address": {"@type": "PostalAddress", "streetAddress": "Уманский 79", "addressLocality": "Санкт-Петербург", "addressCountry": "RU"}, "url": "https://vk.com/public24394539", "priceRange": "от 500 ₽"}</script>
 <style>
 :root{
   --ink:#111820; --muted:#5d6b7a; --line:#e3e8ef; --bg:#f6f8fb; --card:#ffffff;
@@ -62,6 +62,8 @@ section{padding:58px 0}
 h2{font-size:clamp(24px,3vw,34px);margin:0 0 8px;letter-spacing:-.01em}
 .sub{color:var(--muted);margin:0 0 26px;max-width:46em}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cat{font-size:19px;margin:26px 0 10px;letter-spacing:-.01em}
+.cat:first-of-type{margin-top:6px}
 .svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;
   display:flex;flex-direction:column;justify-content:space-between;gap:12px;
   transition:.15s box-shadow,.15s border-color}
@@ -186,24 +188,67 @@ footer a{color:#c9d6e4;text-decoration:none}
 <section id="uslugi">
   <div class="wrap">
     <h2>Услуги и цены</h2>
-    <p class="sub">Цены на работы — «от»: точную сумму называем после осмотра,
-      она зависит от машины и объёма. Стоимость деталей считаем отдельно.</p>
+    <p class="sub">Средние цены по Санкт-Петербургу — «от»: точную сумму называем после
+      осмотра, она зависит от машины и объёма. Стоимость деталей считаем отдельно.</p>
     <div class="grid">
-      <article class="svc"><h3>Диагностика ходовой</h3><div class="price">от 800 <span>₽</span></div><button class="link-btn" type="button" data-service="Диагностика ходовой">Записаться →</button></article>
-<article class="svc"><h3>Замена КПП ВАЗ</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена КПП ВАЗ">Записаться →</button></article>
-<article class="svc"><h3>Замена ремня ГРМ (16 кл.)</h3><div class="price">от 4 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ремня ГРМ (16 кл.)">Записаться →</button></article>
-<article class="svc"><h3>Замена сцепления</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена сцепления">Записаться →</button></article>
-<article class="svc"><h3>Замена масла и фильтра</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена масла и фильтра">Записаться →</button></article>
-<article class="svc"><h3>Кузовной ремонт 1 элемента</h3><div class="price">от 4 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Кузовной ремонт 1 элемента">Записаться →</button></article>
+      <h3 class="cat">Диагностика</h3><div class="grid"><article class="svc"><h3>Компьютерная диагностика</h3><div class="price">от 1 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Компьютерная диагностика">Записаться →</button></article>
+<article class="svc"><h3>Диагностика ходовой</h3><div class="price">от 1 200 <span>₽</span></div><button class="link-btn" type="button" data-service="Диагностика ходовой">Записаться →</button></article>
+<article class="svc"><h3>Диагностика двигателя</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Диагностика двигателя">Записаться →</button></article>
+<article class="svc"><h3>Диагностика перед покупкой</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Диагностика перед покупкой">Записаться →</button></article></div>
+<h3 class="cat">ТО и расходники</h3><div class="grid"><article class="svc"><h3>Замена масла и фильтра</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена масла и фильтра">Записаться →</button></article>
+<article class="svc"><h3>Замена масла в МКПП</h3><div class="price">от 1 200 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена масла в МКПП">Записаться →</button></article>
+<article class="svc"><h3>Замена воздушного фильтра</h3><div class="price">от 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена воздушного фильтра">Записаться →</button></article>
+<article class="svc"><h3>Замена салонного фильтра</h3><div class="price">от 800 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена салонного фильтра">Записаться →</button></article>
+<article class="svc"><h3>Замена свечей зажигания</h3><div class="price">от 800 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена свечей зажигания">Записаться →</button></article>
+<article class="svc"><h3>ТО по регламенту</h3><div class="price">от 4 000 <span>₽</span></div><button class="link-btn" type="button" data-service="ТО по регламенту">Записаться →</button></article></div>
+<h3 class="cat">Двигатель</h3><div class="grid"><article class="svc"><h3>Замена ремня ГРМ (8 кл.)</h3><div class="price">от 4 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ремня ГРМ (8 кл.)">Записаться →</button></article>
+<article class="svc"><h3>Замена ремня ГРМ (16 кл.)</h3><div class="price">от 6 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ремня ГРМ (16 кл.)">Записаться →</button></article>
+<article class="svc"><h3>Замена цепи ГРМ</h3><div class="price">от 12 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена цепи ГРМ">Записаться →</button></article>
+<article class="svc"><h3>Замена прокладки ГБЦ</h3><div class="price">от 15 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена прокладки ГБЦ">Записаться →</button></article>
+<article class="svc"><h3>Замена сальника коленвала</h3><div class="price">от 3 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена сальника коленвала">Записаться →</button></article>
+<article class="svc"><h3>Замена радиатора</h3><div class="price">от 3 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена радиатора">Записаться →</button></article>
+<article class="svc"><h3>Замена термостата</h3><div class="price">от 2 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена термостата">Записаться →</button></article>
+<article class="svc"><h3>Замена водяного насоса (помпы)</h3><div class="price">от 3 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена водяного насоса (помпы)">Записаться →</button></article>
+<article class="svc"><h3>Замена генератора</h3><div class="price">от 3 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена генератора">Записаться →</button></article>
+<article class="svc"><h3>Замена стартера</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена стартера">Записаться →</button></article></div>
+<h3 class="cat">Трансмиссия</h3><div class="grid"><article class="svc"><h3>Замена сцепления</h3><div class="price">от 7 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена сцепления">Записаться →</button></article>
+<article class="svc"><h3>Замена КПП ВАЗ</h3><div class="price">от 8 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена КПП ВАЗ">Записаться →</button></article>
+<article class="svc"><h3>Замена ШРУСа</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ШРУСа">Записаться →</button></article>
+<article class="svc"><h3>Замена пыльника ШРУСа</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена пыльника ШРУСа">Записаться →</button></article></div>
+<h3 class="cat">Ходовая часть</h3><div class="grid"><article class="svc"><h3>Замена амортизатора</h3><div class="price">от 2 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена амортизатора">Записаться →</button></article>
+<article class="svc"><h3>Замена опоры стойки</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена опоры стойки">Записаться →</button></article>
+<article class="svc"><h3>Замена стойки стабилизатора</h3><div class="price">от 1 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена стойки стабилизатора">Записаться →</button></article>
+<article class="svc"><h3>Замена шаровой опоры</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена шаровой опоры">Записаться →</button></article>
+<article class="svc"><h3>Замена рулевой тяги</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена рулевой тяги">Записаться →</button></article>
+<article class="svc"><h3>Замена рулевого наконечника</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена рулевого наконечника">Записаться →</button></article>
+<article class="svc"><h3>Замена ступичного подшипника</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена ступичного подшипника">Записаться →</button></article></div>
+<h3 class="cat">Тормоза</h3><div class="grid"><article class="svc"><h3>Замена тормозных колодок</h3><div class="price">от 2 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена тормозных колодок">Записаться →</button></article>
+<article class="svc"><h3>Замена тормозных дисков</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена тормозных дисков">Записаться →</button></article>
+<article class="svc"><h3>Замена тормозной жидкости</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена тормозной жидкости">Записаться →</button></article>
+<article class="svc"><h3>Ремонт суппорта</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Ремонт суппорта">Записаться →</button></article></div>
+<h3 class="cat">Электрика</h3><div class="grid"><article class="svc"><h3>Замена аккумулятора</h3><div class="price">от 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена аккумулятора">Записаться →</button></article>
+<article class="svc"><h3>Ремонт проводки</h3><div class="price">от 1 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Ремонт проводки">Записаться →</button></article>
+<article class="svc"><h3>Установка сигнализации</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Установка сигнализации">Записаться →</button></article>
+<article class="svc"><h3>Ремонт генератора</h3><div class="price">от 4 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Ремонт генератора">Записаться →</button></article>
+<article class="svc"><h3>Ремонт стартера</h3><div class="price">от 3 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Ремонт стартера">Записаться →</button></article></div>
+<h3 class="cat">Кузов и покраска</h3><div class="grid"><article class="svc"><h3>Кузовной ремонт 1 элемента</h3><div class="price">от 6 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Кузовной ремонт 1 элемента">Записаться →</button></article>
+<article class="svc"><h3>Покраска 1 элемента</h3><div class="price">от 12 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Покраска 1 элемента">Записаться →</button></article>
+<article class="svc"><h3>Полировка кузова</h3><div class="price">от 8 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Полировка кузова">Записаться →</button></article>
+<article class="svc"><h3>Антикор</h3><div class="price">от 15 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Антикор">Записаться →</button></article>
+<article class="svc"><h3>Сварка кузова</h3><div class="price">от 3 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Сварка кузова">Записаться →</button></article>
+<article class="svc"><h3>Замена лобового стекла</h3><div class="price">от 4 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена лобового стекла">Записаться →</button></article>
+<article class="svc"><h3>Ремонт бампера</h3><div class="price">от 3 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Ремонт бампера">Записаться →</button></article></div>
+<h3 class="cat">Прочее</h3><div class="grid"><article class="svc"><h3>Замена глушителя</h3><div class="price">от 2 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена глушителя">Записаться →</button></article>
+<article class="svc"><h3>Заправка кондиционера</h3><div class="price">от 3 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Заправка кондиционера">Записаться →</button></article>
 <article class="svc"><h3>Сход-развал</h3><div class="price">от 2 500 <span>₽</span></div><button class="link-btn" type="button" data-service="Сход-развал">Записаться →</button></article>
-<article class="svc"><h3>Замена тормозных колодок</h3><div class="price">от 1 800 <span>₽</span></div><button class="link-btn" type="button" data-service="Замена тормозных колодок">Записаться →</button></article>
+<article class="svc"><h3>Установка своих запчастей</h3><div class="price">от 1 000 <span>₽</span></div><button class="link-btn" type="button" data-service="Установка своих запчастей">Записаться →</button></article></div>
     </div>
   </div>
 </section>
 
-<section><div class="wrap"><h2>Комплексы со скидкой</h2><p class="sub">Две работы вместе дешевле, чем по отдельности.</p><div class="grid"><article class="bundle"><div class="save">выгода 1 200 ₽</div><h3>Замена КПП ВАЗ + Замена сцепления</h3><div class="price">от 10 800 ₽</div></article>
-<article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена КПП ВАЗ + Кузовной ремонт 1 элемента</h3><div class="price">от 9 400 ₽</div></article>
-<article class="bundle"><div class="save">выгода 1 100 ₽</div><h3>Замена сцепления + Кузовной ремонт 1 элемента</h3><div class="price">от 9 400 ₽</div></article></div></div></section>
+<section><div class="wrap"><h2>Комплексы со скидкой</h2><p class="sub">Две работы вместе дешевле, чем по отдельности.</p><div class="grid"><article class="bundle"><div class="save">выгода 3 000 ₽</div><h3>Замена прокладки ГБЦ + Антикор</h3><div class="price">от 27 000 ₽</div></article>
+<article class="bundle"><div class="save">выгода 2 700 ₽</div><h3>Замена прокладки ГБЦ + Замена цепи ГРМ</h3><div class="price">от 24 300 ₽</div></article>
+<article class="bundle"><div class="save">выгода 2 700 ₽</div><h3>Замена прокладки ГБЦ + Покраска 1 элемента</h3><div class="price">от 24 300 ₽</div></article></div></div></section>
 
 <section class="rental" id="arenda">
   <div class="wrap">
@@ -293,14 +338,57 @@ footer a{color:#c9d6e4;text-decoration:none}
           <label for="service">Что нужно</label>
           <select id="service" name="service">
             <option value="">Не знаю — нужна консультация</option>
-            <option value="Диагностика ходовой">Диагностика ходовой — от 800 ₽</option>
-<option value="Замена КПП ВАЗ">Замена КПП ВАЗ — от 6 000 ₽</option>
-<option value="Замена ремня ГРМ (16 кл.)">Замена ремня ГРМ (16 кл.) — от 4 500 ₽</option>
-<option value="Замена сцепления">Замена сцепления — от 6 000 ₽</option>
+            <option value="Компьютерная диагностика">Компьютерная диагностика — от 1 000 ₽</option>
+<option value="Диагностика ходовой">Диагностика ходовой — от 1 200 ₽</option>
+<option value="Диагностика двигателя">Диагностика двигателя — от 1 500 ₽</option>
+<option value="Диагностика перед покупкой">Диагностика перед покупкой — от 2 500 ₽</option>
 <option value="Замена масла и фильтра">Замена масла и фильтра — от 1 500 ₽</option>
-<option value="Кузовной ремонт 1 элемента">Кузовной ремонт 1 элемента — от 4 500 ₽</option>
+<option value="Замена масла в МКПП">Замена масла в МКПП — от 1 200 ₽</option>
+<option value="Замена воздушного фильтра">Замена воздушного фильтра — от 500 ₽</option>
+<option value="Замена салонного фильтра">Замена салонного фильтра — от 800 ₽</option>
+<option value="Замена свечей зажигания">Замена свечей зажигания — от 800 ₽</option>
+<option value="ТО по регламенту">ТО по регламенту — от 4 000 ₽</option>
+<option value="Замена ремня ГРМ (8 кл.)">Замена ремня ГРМ (8 кл.) — от 4 500 ₽</option>
+<option value="Замена ремня ГРМ (16 кл.)">Замена ремня ГРМ (16 кл.) — от 6 500 ₽</option>
+<option value="Замена цепи ГРМ">Замена цепи ГРМ — от 12 000 ₽</option>
+<option value="Замена прокладки ГБЦ">Замена прокладки ГБЦ — от 15 000 ₽</option>
+<option value="Замена сальника коленвала">Замена сальника коленвала — от 3 000 ₽</option>
+<option value="Замена радиатора">Замена радиатора — от 3 000 ₽</option>
+<option value="Замена термостата">Замена термостата — от 2 000 ₽</option>
+<option value="Замена водяного насоса (помпы)">Замена водяного насоса (помпы) — от 3 500 ₽</option>
+<option value="Замена генератора">Замена генератора — от 3 000 ₽</option>
+<option value="Замена стартера">Замена стартера — от 2 500 ₽</option>
+<option value="Замена сцепления">Замена сцепления — от 7 000 ₽</option>
+<option value="Замена КПП ВАЗ">Замена КПП ВАЗ — от 8 000 ₽</option>
+<option value="Замена ШРУСа">Замена ШРУСа — от 2 500 ₽</option>
+<option value="Замена пыльника ШРУСа">Замена пыльника ШРУСа — от 1 500 ₽</option>
+<option value="Замена амортизатора">Замена амортизатора — от 2 000 ₽</option>
+<option value="Замена опоры стойки">Замена опоры стойки — от 1 500 ₽</option>
+<option value="Замена стойки стабилизатора">Замена стойки стабилизатора — от 1 000 ₽</option>
+<option value="Замена шаровой опоры">Замена шаровой опоры — от 1 500 ₽</option>
+<option value="Замена рулевой тяги">Замена рулевой тяги — от 1 500 ₽</option>
+<option value="Замена рулевого наконечника">Замена рулевого наконечника — от 1 500 ₽</option>
+<option value="Замена ступичного подшипника">Замена ступичного подшипника — от 2 500 ₽</option>
+<option value="Замена тормозных колодок">Замена тормозных колодок — от 2 000 ₽</option>
+<option value="Замена тормозных дисков">Замена тормозных дисков — от 2 500 ₽</option>
+<option value="Замена тормозной жидкости">Замена тормозной жидкости — от 1 500 ₽</option>
+<option value="Ремонт суппорта">Ремонт суппорта — от 2 500 ₽</option>
+<option value="Замена аккумулятора">Замена аккумулятора — от 500 ₽</option>
+<option value="Ремонт проводки">Ремонт проводки — от 1 500 ₽</option>
+<option value="Установка сигнализации">Установка сигнализации — от 6 000 ₽</option>
+<option value="Ремонт генератора">Ремонт генератора — от 4 500 ₽</option>
+<option value="Ремонт стартера">Ремонт стартера — от 3 500 ₽</option>
+<option value="Кузовной ремонт 1 элемента">Кузовной ремонт 1 элемента — от 6 000 ₽</option>
+<option value="Покраска 1 элемента">Покраска 1 элемента — от 12 000 ₽</option>
+<option value="Полировка кузова">Полировка кузова — от 8 000 ₽</option>
+<option value="Антикор">Антикор — от 15 000 ₽</option>
+<option value="Сварка кузова">Сварка кузова — от 3 000 ₽</option>
+<option value="Замена лобового стекла">Замена лобового стекла — от 4 000 ₽</option>
+<option value="Ремонт бампера">Ремонт бампера — от 3 500 ₽</option>
+<option value="Замена глушителя">Замена глушителя — от 2 000 ₽</option>
+<option value="Заправка кондиционера">Заправка кондиционера — от 3 000 ₽</option>
 <option value="Сход-развал">Сход-развал — от 2 500 ₽</option>
-<option value="Замена тормозных колодок">Замена тормозных колодок — от 1 800 ₽</option>
+<option value="Установка своих запчастей">Установка своих запчастей — от 1 000 ₽</option>
             <option value="Другое">Другое</option>
           </select>
         </div>
